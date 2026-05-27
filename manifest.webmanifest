@@ -1,0 +1,10 @@
+{
+  "name": "Russo-Ukraine ORBAT Interactive Map V4 Desktop Zoom",
+  "short_name": "ORBAT V4 Zoom",
+  "description": "Desktop GitHub Pages version with zoomable map.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12"
+}
